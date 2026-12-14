@@ -1,0 +1,12 @@
+#!/bin/bash
+# Stands in for Antigravity's agentapi in the tests: records each call, never runs a model.
+printf '%s\n' "$*" >> "$STUB_LOG"
+if [ -f "$STUB_FAIL" ] && [ "$1" = "send-message" ]; then
+  echo '{"error": "conversation not found"}'
+  exit 1
+fi
+if [ "$1" = "new-conversation" ]; then
+  printf '{\n  "response": {\n    "newConversation": {\n      "conversationId": "11111111-2222-3333-4444-555555555555"\n    }\n  }\n}\n'
+else
+  echo '{"response": {"sendMessage": {}}}'
+fi

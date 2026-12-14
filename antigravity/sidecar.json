@@ -1,0 +1,23 @@
+{
+  "display_name": "Claude bridge",
+  "description": "Every minute, checks the bridge folder for requests from Claude Code. When one is open, sends one run to the bridge conversation, which handles it in the built-in browser under the folder's AGENTS.md and saves the results for Claude Code. With no open request it does nothing and uses no model.",
+  "builtin": "schedule",
+  "args": [
+    "* * * * *",
+    "/bin/bash",
+    "__SIDECAR_DIR__/gate.sh"
+  ],
+  "env": {
+    "BRIDGE_DIR": "__BRIDGE_DIR__"
+  },
+  "restart_policy": "always",
+  "agent_permissions": {
+    "workspace_uris": [
+      "file://__BRIDGE_DIR__"
+    ],
+    "access_grants": [
+      "execute_url(example.com)"
+    ],
+    "allows_user_interactions": true
+  }
+}
