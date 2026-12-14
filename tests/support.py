@@ -21,7 +21,7 @@ class Sandbox:
     """A temporary bridge folder (copied from bridge-template), gate state and a stub agentapi."""
 
     def __init__(self):
-        self.tmp = tempfile.mkdtemp(prefix="causeway-test-")
+        self.tmp = tempfile.mkdtemp(prefix="bridge-test-")
         self.bridge = os.path.join(self.tmp, "bridge")
         shutil.copytree(TEMPLATE, self.bridge)
         self.state = os.path.join(self.tmp, "state")

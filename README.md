@@ -1,8 +1,8 @@
-# Causeway
+# Bridge
 
 A cross-vendor agent harness: Claude Code hands browser tasks to a Gemini agent in Google Antigravity through a file-based job queue. Reads run on Gemini Flash and actions on Gemini Pro, a dispatcher recovers stuck jobs, and nothing is submitted or sent until a person types an approval word.
 
-I designed and built Causeway, with Claude Code as my AI coding agent.
+I designed and built Bridge, with Claude Code as my AI coding agent.
 
 ## At a glance
 
