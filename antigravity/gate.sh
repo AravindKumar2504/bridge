@@ -1,5 +1,5 @@
 #!/bin/bash
-# The gate: Switchyard's dispatcher. Antigravity runs it every minute (see sidecar.json).
+# The gate: Causeway's dispatcher. Antigravity runs it every minute (see sidecar.json).
 #
 # When Claude Code leaves an open request in $BRIDGE/requests, the gate sends one
 # message to the ONE bridge conversation (its id is saved in $STATE/conversation).

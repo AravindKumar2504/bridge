@@ -1,6 +1,6 @@
-# Model triage: Switchyard's next layer
+# Model triage: Causeway's next layer
 
-**Status: a design. Nothing in this document is built yet.** Today Switchyard is the browser lane described in the [README](../README.md); this page is the plan for the layer above it.
+**Status: a design. Nothing in this document is built yet.** Today Causeway is the browser lane described in the [README](../README.md); this page is the plan for the layer above it.
 
 The idea: pick a lane for every task, not only for browser work. A small local model scores each task, the cheapest lane that can safely do it takes it, and a failed check moves the task up a lane.
 
@@ -43,5 +43,5 @@ It is built only from Claude Code's own pieces (subagents, skills, hooks and MCP
   1. Claude Opus at maximum effort for everything;
   2. Claude Opus at high effort;
   3. Claude Sonnet with Opus as its advisor;
-  4. Switchyard's triage.
+  4. Causeway's triage.
 - **Reported for each setup:** Claude tokens, wall-clock time, pass rate, escalations and human approvals. If plain lower effort wins, that is the finding.
